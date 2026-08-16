@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Sa7hil Campaign - Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+  <div class="brand">
+
+    <img src="logo.png" alt="Sa7hil Logo">
+
+    <div>
+      <b>Sa7hil Campaign</b>
+      <small>SMART • SIMPLE • SECURE</small>
+    </div>
+
+  </div>
+
+  <button
+    class="btn"
+    id="logoutBtn"
+  >
+    Logout
+  </button>
+
+</header>
+
+
+<main>
+
+<!-- DASHBOARD -->
+
+<section class="section">
+
+  <span class="tag">
+    DASHBOARD
+  </span>
+
+  <h1>
+    Welcome to Sa7hil Campaign
+  </h1>
+
+  <div class="card">
+
+    <h2>
+      👤 Account
+    </h2>
+
+    <p id="userInfo">
+      Loading...
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CAMPAIGN -->
+
+<section
+  id="campaign"
+  class="section"
+>
+
+  <h2>
+    🚀 Start Campaign
+  </h2>
+
+  <div class="card campaign-card">
+
+    <span class="tag">
+      CAMPAIGN SETUP
+    </span>
+
+    <h2>
+      Create Your Campaign
+    </h2>
+
+    <p>
+      Campaign name, goal और details भरकर अपना campaign शुरू करें।
+    </p>
+
+    <input
+      id="campaignName"
+      type="text"
+      placeholder="Campaign Name"
+    >
+
+    <input
+      id="campaignGoal"
+      type="text"
+      placeholder="Campaign Goal"
+    >
+
+    <textarea
+      id="campaignDescription"
+      placeholder="Campaign Description"
+    ></textarea>
+
+    <button
+      class="btn"
+      id="launchCampaignBtn"
+    >
+      🚀 Launch Campaign
+    </button>
+
+    <p id="campaignMessage"></p>
+
+  </div>
+
+</section>
+
+
+<!-- WALLET -->
+
+<section
+  id="wallet"
+  class="section"
+>
+
+  <h2>
+    💰 Wallet
+  </h2>
+
+  <div class="card balance">
+
+    <span class="tag">
+      BALANCE
+    </span>
+
+    <strong>
+      ₹0.00
+    </strong>
+
+    <p>
+      Wallet payment integration बाद में जोड़ा जा सकता है।
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- REPORTS -->
+
+<section
+  id="reports"
+  class="section"
+>
+
+  <h2>
+    📊 Reports
+  </h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Daily Report</h3>
+      <p>Campaign activity और progress.</p>
+    </div>
+
+    <div class="card">
+      <h3>Weekly Report</h3>
+      <p>Weekly performance data.</p>
+    </div>
+
+    <div class="card">
+      <h3>Transactions</h3>
+      <p>Wallet transaction history.</p>
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<footer>
+  © 2026 Sa7hil Campaign • Smart • Simple • Secure
+</footer>
+
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

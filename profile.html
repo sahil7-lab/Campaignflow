@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Profile - Sa7hil</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <a class="brand" href="index.html">
+
+    <img
+      src="logo.png"
+      alt="Sa7hil Logo"
+    >
+
+    <span>
+      Sa7hil Campaign
+    </span>
+
+  </a>
+
+  <nav>
+
+    <a href="dashboard.html">
+      Dashboard
+    </a>
+
+    <a href="campaigns.html">
+      Campaigns
+    </a>
+
+    <a href="reports.html">
+      Reports
+    </a>
+
+    <a href="profile.html">
+      Profile
+    </a>
+
+  </nav>
+
+</header>
+
+
+<main>
+
+<section class="section">
+
+  <span class="badge">
+    PROFILE
+  </span>
+
+  <h1>
+    My Profile
+  </h1>
+
+
+  <div class="profile-card">
+
+    <img
+      src="logo.png"
+      alt="Profile"
+      class="profile-logo"
+    >
+
+    <h2>
+      Sa7hil Campaign User
+    </h2>
+
+    <p id="profileEmail">
+      Email: Not logged in
+    </p>
+
+    <button
+      class="btn secondary"
+      id="logoutBtn"
+    >
+      Logout
+    </button>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<footer>
+  © 2026 Sa7hil Campaign
+</footer>
+
+
+<script type="module">
+
+import {
+  initializeApp
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+
+import {
+  getAuth,
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+
+
+const firebaseConfig = {
+
+  apiKey:
+    "AIzaSyC9rQiWEwvq8CmG5Jf-ozgNvBRyhb3Ex_4",
+
+  authDomain:
+    "sa7hil-58891.firebaseapp.com",
+
+  projectId:
+    "sa7hil-58891",
+
+  storageBucket:
+    "sa7hil-58891.firebasestorage.app",
+
+  messagingSenderId:
+    "587003472823",
+
+  appId:
+    "1:587003472823:web:659bd39c1b519788865632"
+
+};
+
+
+const app =
+  initializeApp(firebaseConfig);
+
+const auth =
+  getAuth(app);
+
+
+onAuthStateChanged(
+  auth,
+  (user) => {
+
+    if (!user) {
+
+      document
+        .getElementById("profileEmail")
+        .textContent =
+        "Email: Not logged in";
+
+      return;
+
+    }
+
+    document
+      .getElementById("profileEmail")
+      .textContent =
+      "Email: " +
+      (
+        user.email ||
+        user.phoneNumber ||
+        "User"
+      );
+
+  }
+);
+
+
+document
+  .getElementById("logoutBtn")
+  .addEventListener(
+    "click",
+    async () => {
+
+      await signOut(auth);
+
+      window.location.href =
+        "index.html";
+
+    }
+  );
+
+</script>
+
+</body>
+</html>

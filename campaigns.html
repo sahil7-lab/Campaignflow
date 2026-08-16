@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Campaigns - Sa7hil</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <a class="brand" href="index.html">
+    <img src="logo.png" alt="Sa7hil Logo">
+    <span>Sa7hil Campaign</span>
+  </a>
+
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="campaigns.html">Campaigns</a>
+    <a href="reports.html">Reports</a>
+    <a href="profile.html">Profile</a>
+  </nav>
+
+</header>
+
+<main>
+
+<section class="section">
+
+  <span class="badge">CAMPAIGNS</span>
+
+  <h1>Create Campaign</h1>
+
+  <div class="form-card">
+
+    <input
+      id="campaignName"
+      type="text"
+      placeholder="Campaign Name"
+    >
+
+    <input
+      id="campaignGoal"
+      type="text"
+      placeholder="Campaign Goal"
+    >
+
+    <textarea
+      id="campaignDescription"
+      placeholder="Campaign Description"
+    ></textarea>
+
+    <button
+      class="btn"
+      id="createCampaign"
+    >
+      🚀 Create Campaign
+    </button>
+
+    <p id="campaignMessage"></p>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <span class="badge">YOUR CAMPAIGNS</span>
+
+  <h2>Campaign List</h2>
+
+  <div
+    id="campaignList"
+    class="cards"
+  >
+
+    <div class="card">
+      <h3>No campaigns yet</h3>
+      <p>Create your first campaign.</p>
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  © 2026 Sa7hil Campaign
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

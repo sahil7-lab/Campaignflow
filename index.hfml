@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sa7hill Firebase Phone OTP Authentication">
+  <title>Sa7hill | Phone OTP Login</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- AUTH -->
+    <section id="authCard" class="auth-card">
+
+      <div class="brand">
+        <div class="logo">S</div>
+        <h1>Sa7hill</h1>
+        <p>Secure phone authentication</p>
+      </div>
+
+
+      <!-- PHONE FORM -->
+      <div id="phoneSection">
+
+        <h2>Login / Create Account</h2>
+
+        <p class="form-info">
+          Enter your mobile number and we'll send you a verification code.
+        </p>
+
+        <form id="phoneForm">
+
+          <div class="input-group">
+
+            <label for="phoneNumber">
+              Mobile Number
+            </label>
+
+            <div class="phone-input">
+
+              <span class="country-code">+91</span>
+
+              <input
+                type="tel"
+                id="phoneNumber"
+                placeholder="9876543210"
+                maxlength="10"
+                inputmode="numeric"
+                autocomplete="tel"
+                required
+              >
+
+            </div>
+
+          </div>
+
+
+          <!-- reCAPTCHA -->
+          <div id="recaptcha-container"></div>
+
+
+          <button
+            type="submit"
+            id="sendOtpBtn"
+            class="btn primary-btn"
+          >
+            Send OTP
+          </button>
+
+        </form>
+
+        <p class="security-note">
+          🔒 Your phone number is verified securely using Firebase.
+        </p>
+
+      </div>
+
+
+      <!-- OTP FORM -->
+      <div id="otpSection" class="hidden">
+
+        <div class="otp-icon">📱</div>
+
+        <h2>Verify OTP</h2>
+
+        <p class="form-info">
+          Enter the 6-digit code sent to
+        </p>
+
+        <p id="sentNumber" class="sent-number">
+          +91 XXXXX XXXXX
+        </p>
+
+
+        <form id="otpForm">
+
+          <div class="input-group">
+
+            <label for="otpCode">
+              Verification Code
+            </label>
+
+            <input
+              type="text"
+              id="otpCode"
+              class="otp-input"
+              placeholder="000000"
+              maxlength="6"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              required
+            >
+
+          </div>
+
+
+          <button
+            type="submit"
+            id="verifyOtpBtn"
+            class="btn primary-btn"
+          >
+            Verify OTP
+          </button>
+
+        </form>
+
+
+        <button
+          id="resendOtp"
+          class="text-btn"
+        >
+          Resend OTP
+        </button>
+
+
+        <button
+          id="changeNumber"
+          class="change-number"
+        >
+          ← Change phone number
+        </button>
+
+      </div>
+
+
+      <!-- MESSAGE -->
+      <div id="message" class="message"></div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="dashboard hidden">
+
+      <div class="dashboard-header">
+
+        <div>
+
+          <p class="welcome-small">
+            Welcome back
+          </p>
+
+          <h1 id="userTitle">
+            User
+          </h1>
+
+        </div>
+
+
+        <button
+          id="logoutBtn"
+          class="logout-btn"
+        >
+          Logout
+        </button>
+
+      </div>
+
+
+      <div class="dashboard-content">
+
+
+        <!-- PROFILE -->
+        <div class="profile-card">
+
+          <div
+            id="profileIcon"
+            class="profile-icon"
+          >
+            U
+          </div>
+
+          <h2 id="profileName">
+            User
+          </h2>
+
+          <p id="profilePhone">
+            +91 XXXXX XXXXX
+          </p>
+
+          <span class="verified-badge">
+            ✓ Phone Verified
+          </span>
+
+        </div>
+
+
+        <!-- PROJECT -->
+        <div class="project-card">
+
+          <span class="project-label">
+            MY PROJECT
+          </span>
+
+          <h2>
+            Sa7hill GitHub Project
+          </h2>
+
+          <p>
+            Your Firebase authenticated dashboard is ready.
+            Add your project features, services and content here.
+          </p>
+
+          <a
+            href="https://sa7hill.github.io"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-btn"
+          >
+            Visit Project
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
